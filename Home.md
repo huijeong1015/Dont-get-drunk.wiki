@@ -1,5 +1,5 @@
 # Welcome to the Don't get drunk Wiki!
-## **Initial Concept:**
+## **Initial Concept**
 * A drinking game.
 * The character is drinking and talking with her friend. Her friend's words showed up in her head (like bubbles, inspired by [Dumbo (1941) - Drunk Scene](https://www.youtube.com/watch?v=71Z8HvUvPjk)).
 * To stay sober, the player should pop the word bubbles (inspired by TypeRacer)
